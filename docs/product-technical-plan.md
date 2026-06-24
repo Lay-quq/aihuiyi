@@ -1,10 +1,12 @@
-# AI议会亭：产品与技术执行计划
+# CouncilForge Product and Technical Plan
+
+This document is the public product and engineering plan for CouncilForge. It describes the intended user experience, system rules, safety boundaries, architecture, acceptance criteria, and phased roadmap. It is not an internal prompt and does not contain private API keys, credentials, or user data.
 
 ## 1. 项目概述
 
 ### 1.1 产品目标
 
-AI议会亭是一套面向复杂决策问题的多智能体讨论与投票系统。
+CouncilForge 是一套面向复杂决策问题的多智能体讨论与投票系统。
 
 用户输入一个需要解决的复杂问题后，系统将：
 
@@ -21,7 +23,7 @@ AI议会亭是一套面向复杂决策问题的多智能体讨论与投票系统
 
 ### 1.2 产品价值
 
-AI议会亭不是简单地让多个模型轮流输出内容，而是通过明确角色、独立上下文、多轮质询、秘密投票和结构化报告，帮助用户：
+CouncilForge 不是简单地让多个模型轮流输出内容，而是通过明确角色、独立上下文、多轮质询、秘密投票和结构化报告，帮助用户：
 
 - 发现问题中的隐藏风险；
 - 获得不同立场和专业视角；
@@ -1397,3 +1399,4 @@ def generate_report(session, vote_result):
 - 最终投票不是机械站队；
 - 报告可以用于实际决策；
 - 整个过程可以追溯和审计。
+
