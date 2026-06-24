@@ -170,8 +170,6 @@ sh infra/restore.sh backups/20260101T000000Z
 
 CouncilForge 目前适合作为可运行的产品原型和工程底座继续迭代。核心审议闭环、模型连接、密封投票、报告生成、回放、Docker Compose 部署和测试基线已经具备；更高强度的生产上线仍应继续补充长期压测、权限审计、监控告警和真实用户试运行。
 
-完整产品与技术计划见 [docs/product-technical-plan.md](docs/product-technical-plan.md)。
-
 ## 路线图
 
 - 更细粒度的证据引用校验和报告事实追溯；
