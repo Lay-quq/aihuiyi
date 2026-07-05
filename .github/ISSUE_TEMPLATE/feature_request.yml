@@ -1,0 +1,24 @@
+name: Feature request
+description: Suggest a CouncilForge improvement
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Decision scenario
+      description: What kind of deliberation or deployment workflow does this improve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: Describe the desired behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: auditability
+    attributes:
+      label: Auditability and safety impact
+      description: How does this affect evidence, voting, replay, privacy, or production safety?

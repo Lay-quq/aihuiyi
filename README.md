@@ -1,10 +1,32 @@
 # CouncilForge
 
+[English](README.en.md) | 中文
+
+[![AI deliberation](https://img.shields.io/badge/AI-deliberation-7c3aed?style=for-the-badge)](#它解决了什么)
+[![Docker Compose](https://img.shields.io/badge/Docker-Compose-2563eb?style=for-the-badge)](#生产部署)
+[![FastAPI + Next.js](https://img.shields.io/badge/FastAPI%20%2B%20Next.js-111827?style=for-the-badge)](#技术栈)
+
 > 把复杂问题交给一场可追溯、可投票、可复盘的 AI 审议。
 
 CouncilForge 不是“让一个模型给答案”的聊天工具，而是一座为复杂问题搭建的 AI 审议厅。它可以让多个模型或多个差异化代理围绕同一个议案展开交叉对话、质询、反驳和复议：有人代表风险控制，有人代表增长机会，有人坚持证据标准，有人专门寻找反例。每一轮讨论都会推动观点碰撞和立场更新，最终通过密封投票确定集体判断，并生成一份能够追溯到代理发言、证据来源、投票理由和结论形成过程的决策报告。
 
 ![CouncilForge 工作台](docs/aihuiyi-workbench.png)
+
+## 快速判断是否适合你
+
+适合：
+
+- 你需要多个 AI 角色围绕复杂决策进行结构化审议，而不是只要一个聊天答案。
+- 你关心每个结论背后的证据、反驳、投票理由和复盘记录。
+- 你想自托管一套带模型连接、密封投票、报告生成和回放的 AI 决策工作台。
+
+不适合：
+
+- 你只需要一个轻量聊天框。
+- 你不想配置模型供应商 API Key。
+- 你不需要审计、回放、投票或多代理差异化。
+
+如果 CouncilForge 的“AI 审议厅”方向对你有启发，欢迎点 star，帮助这个小众但很有用的方向被更多人看到。
 
 ## 它解决了什么
 
@@ -137,6 +159,28 @@ npm run build
 ```
 
 本仓库包含 GitHub Actions：每次 push 到 `main` 或提交 PR 时，会运行后端测试和前端生产构建。
+
+## 参与贡献
+
+适合贡献的方向：
+
+- 新的会议模板、议员生成策略和反转条件设计。
+- 更强的证据引用校验、报告事实追溯和回放体验。
+- 新模型供应商适配和 OpenAI-compatible 网关兼容性。
+- 部署脚本、监控、备份恢复和生产硬化。
+- UI 可用性、可访问性和中英文文案。
+
+提交前建议至少运行：
+
+```powershell
+cd backend
+pytest
+
+cd ../frontend
+npm run build
+```
+
+更多说明见 [CONTRIBUTING.md](CONTRIBUTING.md)。
 
 ## 关键端点
 
